@@ -1,0 +1,45 @@
+{
+  "id": "sample-puzzle-001",
+  "title": "Sample Puzzle",
+  "type": "word-puzzle",
+  "difficulty": "easy",
+  "description": "This is a sample puzzle file to demonstrate the folder structure.",
+  "data": {
+    "grid": [
+      ["C", "A", "T"],
+      ["A", "R", "E"],
+      ["R", "E", "D"]
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Feline pet",
+          "answer": "CAT"
+        },
+        {
+          "number": 2,
+          "text": "To exist",
+          "answer": "ARE"
+        },
+        {
+          "number": 3,
+          "text": "Color",
+          "answer": "RED"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "Automobile",
+          "answer": "CAR"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "created": "2026-02-12",
+    "author": "Sample Author",
+    "version": "1.0"
+  }
+}
